@@ -1,0 +1,5 @@
+# Requisitos para correr la aplicación
+# Instala ejecutando: pip install -r REquisitos.txt
+
+streamlit==1.28.0
+psycopg2-binary==2.9.9
